@@ -140,4 +140,7 @@ To create your first project:
 |Access denied	|Insufficient user permissions| Verify that your assigned role has permission to perform the action.|
 |Unable to send invitation email|	SMTP configuration issue| Verify the SMTP configuration.|
 
+## Expected Result
+TaskFlow is installed and running successfully. The administrator account is configured, user accounts are created, and the first project is available in the
+application. Users can sign in and access TaskFlow functionality based on their assigned roles and permissions.
 ## Next Steps
