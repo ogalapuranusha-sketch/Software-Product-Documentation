@@ -18,7 +18,7 @@ TaskFlow is a project and task management application that provides a centralize
 - Team members
 
 ## Prerequisites
-Ensure your environment meets the following system requirements before installing TaskFlow.
+Make sure your environment meets the following system requirements before installing TaskFlow.
 
 ### Server Requirements
 |Component|Minimum Requirement|

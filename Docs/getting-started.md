@@ -4,7 +4,7 @@
 TaskFlow enables organizations to streamline the project management by providing a centralized workspace where teams can collaborate and monitor project activities. This guide walks you through setting up an administrator account, adding users and creating your first project.
 
 ## Before you begin
-Ensure your environment meets the following system requirements before installing TaskFlow.
+Make sure your environment meets the following system requirements before installing TaskFlow.
 
 ### Server requirements
 |Component|Minimum requirement|
