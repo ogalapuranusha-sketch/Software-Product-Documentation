@@ -80,25 +80,11 @@ To install and access TaskFlow:
 
 On first launch, the application displays the administrator account setup page. 
 
-## Set up an administrator account
-The administrator account setup page appears only during initial application setup.	
-
-To set up an administrator account:
-1. In the **Full Name** field, enter your full name (1-100 characters).
-
-2. In the **Email Address** field, enter a valid and unique email address.
-
-3. In the **Password** field, enter a password containing at least 12 characters.
-    - At least one uppercase
-    - At least one lowercase
-    - At least one number
-    - At least one special character
-
-4. In the **Confirm Password** field, re-enter your password. The passwords must match.
-
-5. Click **Create Account**.
-
-After successful account creation, TaskFlow automatically assigns the Administrator role to your account and redirects you to the **Sign In** page.
+## Create an administrator account
+When you launch TaskFlow for the first time, the administrator account setup page appears.  
+Create the initial administrator account to access TaskFlow and manage the application.  
+For detailed instructions, including mandatory fields and password requirements, see [Create an administrator account](../installation/admin-setup.md).  
+After successfully creating the account, you are redirected to the login page.
 
 ## Add users
 Only users with the Administrator role can create new user accounts.

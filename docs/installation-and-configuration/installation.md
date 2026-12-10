@@ -79,4 +79,4 @@ On first launch, **TaskFlow** displays the administrator account setup page.
 
 ## Next steps
 After installing TaskFlow, complete the initial administrator account setup.  
-For instructions, see the [Administrator Account Setup guide](admin-setup.md).
+For instructions, see the [Create an administrator account](admin-setup.md).
