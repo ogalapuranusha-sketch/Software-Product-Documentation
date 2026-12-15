@@ -190,5 +190,5 @@ If the task status update fails, the **Update Task Status** dialog remains open,
 ## Related documentation
 
 - [Project management](project-management.md)
-- [Roles and permissions](roles-and-permissions.md)
+- [Roles and permissions](../reference/roles-and-permissions.md)
 

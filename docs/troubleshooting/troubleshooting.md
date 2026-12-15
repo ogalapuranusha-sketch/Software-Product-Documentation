@@ -169,6 +169,6 @@ For more information, see
 
 ## Related documentation
 
-- [Installation guide](../installation/installation.md)
-- [Configuration guide](../configuration/configuration.md)
+- [Installation guide](../installation-and-configuration/installation.md)
+- [Configuration guide](../installation-and-configuration/configuration.md)
 - [Roles and permissions](../reference/roles-and-permissions.md)
