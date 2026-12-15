@@ -99,7 +99,8 @@ Only users with the Administrator role can create new user accounts.
 6. Click **Add User**.
 
 TaskFlow sends an invitation email to the user.  
-For detailed administrator account setup instructions visit the [Administrator Documentation](../installation-and-configuration/admin-setup.md) section.
+
+For detailed instructions on how to add users in TaskFlow,, visit the [Add User Account Guide](../how-to-guides/add-users.md) section.
 
 ## Create your first project
 Only users with the Administrator or Project Manager role can create projects.
