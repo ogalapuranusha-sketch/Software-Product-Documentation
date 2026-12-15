@@ -283,4 +283,4 @@ If the restoration operation fails, the project retains its **Archived** status 
 
 ## Related documentation
 - [Task management](task-management.md)
-- [Roles and permissions](roles-and-permissions.md)
+- [Roles and permissions](../reference/roles-and-permissions.md)

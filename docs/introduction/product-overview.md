@@ -81,7 +81,7 @@ Project managers can manage only the projects they own. Team members can access 
 
 ## Documentation Contents
 - [Getting Started](getting-started.md) – Learn how to set up and start using TaskFlow.
-- [Install Taskflow](../installation/installation.md) - Learn how to install TaskFlow.
-- [TaskFlow Configurion](../installation/configuration.md) - Learn how to configure TaskFlow using environment variables.
-- [Create an administrator account](../installation/admin-setup.md)- Learn how to set up an initial administrator account in TaskFlow.
-- [README](../README.md) – View the project introduction and quick start instructions.
+- [Install Taskflow](../installation-and-configuration/installation.md) - Learn how to install TaskFlow.
+- [TaskFlow Configurion](../installation-and-configuration/configuration.md) - Learn how to configure TaskFlow using environment variables.
+- [Create an administrator account](../installation-and-configuration/admin-setup.md)- Learn how to set up an initial administrator account in TaskFlow.
+- [README](../../README.md) – View the project introduction and quick start instructions.

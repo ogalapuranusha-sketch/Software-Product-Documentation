@@ -83,7 +83,7 @@ On first launch, the application displays the administrator account setup page.
 ## Create an administrator account
 When you launch TaskFlow for the first time, the administrator account setup page appears.  
 Create the initial administrator account to access TaskFlow and manage the application.  
-For detailed instructions, including mandatory fields and password requirements, see [Create an administrator account](../installation/admin-setup.md).  
+For detailed instructions, including mandatory fields and password requirements, see [Create an administrator account](../installation-and-configuration/admin-setup.md).  
 After successfully creating the account, you are redirected to the login page.
 
 ## Add users
@@ -99,7 +99,7 @@ Only users with the Administrator role can create new user accounts.
 6. Click **Add User**.
 
 TaskFlow sends an invitation email to the user.  
-For detailed administrator account setup instructions visit the [Administrator Documentation](docs/administration/installation.md) section.
+For detailed administrator account setup instructions visit the [Administrator Documentation](../installation-and-configuration/admin-setup.md) section.
 
 ## Create your first project
 Only users with the Administrator or Project Manager role can create projects.
@@ -128,4 +128,23 @@ To create your first project:
 
 ## Expected Result
 TaskFlow is installed and running successfully. The administrator account is configured, user accounts are created, and the first project is available in the application. Users can sign in and access TaskFlow functionality based on their assigned roles and permissions.
-## Next Steps
+
+## Next steps
+
+After setting up TaskFlow and logging in, explore the following
+guides based on your role and responsibilities:
+
+- [Roles and permissions](../reference/roles-and-permissions.md):
+  Understand user roles, permissions, and access restrictions.
+- [Add users to TaskFlow](../how-to-guides/add-users.md):
+  Create user accounts and assign roles.
+- [Project management](../user-guides/project-management.md):
+  Create, view, and manage projects.
+- [Task management](../user-guides/task-management.md):
+  Create, assign, and manage tasks.
+- [Project report generation](../user-guides/report-generation.md):
+  Generate, view, and export project reports.
+
+For additional assistance, see the
+[FAQs](../frequently-asked-questions/faqs.md) and
+[Troubleshooting guide](../troubleshooting/troubleshooting.md).
