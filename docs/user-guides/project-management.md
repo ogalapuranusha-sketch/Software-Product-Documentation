@@ -1,7 +1,7 @@
 # Project management user guide
 
 ## Overview
-This guide describes how to create, view, edit and archive projects in TaskFlow.
+This guide describes how to create, view, edit, archive and restore projects in TaskFlow.
 
 ## Create a project
 

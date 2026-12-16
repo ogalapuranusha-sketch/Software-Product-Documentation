@@ -43,7 +43,7 @@ TaskFlow supports the latest two major versions of the following web browsers:
         ```
 
 2. **Create the configuration file**.
-    - Create the `.env` configuration file by copying the `.env example` template:
+    - Create the `.env` configuration file by copying the `.env.example` template:
         ```bash
         cp .env.example .env
         ```
@@ -77,5 +77,5 @@ TaskFlow supports the latest two major versions of the following web browsers:
 On first launch, **TaskFlow** displays the administrator account setup page.
 
 ## Next steps
-After installing TaskFlow, complete the initial administrator account setup and TaskFlow configuration.  
-For instructions, see the [Create an administrator account](admin-setup.md) and [Configure TaskFlow](configuration.md)
+After installing TaskFlow, complete the  TaskFlow configuration and initial administrator account setup.
+For instructions, see the [Configure TaskFlow](configuration.md) and [Create an administrator account](admin-setup.md)
