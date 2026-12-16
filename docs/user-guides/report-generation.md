@@ -5,12 +5,14 @@ This guide describes how to generate and export a project report.
 
 ## Prerequisites
 
-Ensure that:
+Ensure that:  
+
 - TaskFlow is installed and running on your server.
 - You can access TaskFlow through a supported web browser.
 - You are logged in to TaskFlow with the **Administrator** or **Project Manager** role.
 
-    > **Note:**Project managers can generate reports only for projects they own.
+    !!! note
+        Project managers can generate reports only for projects they own.
 
 ## To generate a project report
 
@@ -22,9 +24,8 @@ Ensure that:
     - **Start Date**: Select a valid date using the date picker.
     - **End Date**: Select a valid date that is on or after the start date using the date picker.
 
-    > **Note:** Both dates must fall within the selected project's start and end dates.  
-    > Future dates are not permitted.  
-    > The maximum supported reporting date range is 90 days.
+    !!! note
+        Both dates must fall within the selected project's start and end dates. Future dates are not permitted. The maximum supported reporting date range is 90 days.
 
 4. Click **Generate Report**.
 
@@ -32,11 +33,11 @@ Ensure that:
 
 - The generated report is displayed in the **Report Summary** section of the **Project Report** page.
 - The report displays the following metrics:
-  - Total Tasks
-  - Completed Tasks
-  - Pending Tasks
-  - Overdue Tasks
-  - Completion Percentage
+    - Total Tasks
+    - Completed Tasks
+    - Pending Tasks
+    - Overdue Tasks
+    - Completion Percentage
 - The selected project and date range are retained and remain editable.
 - The **Export CSV** and **Export PDF** buttons become available.
 
@@ -61,12 +62,14 @@ error and retry report generation.
 
 ### Prerequisites
 
-Ensure that:
+Ensure that:  
+
 - TaskFlow is installed and running on your server.
 - You can access TaskFlow through a supported web browser.
 - You are logged in to TaskFlow with the **Administrator** or **Project Manager** role.
 
-    > **Note:** Project managers can generate reports only for projects they own.
+    !!! note
+        Project managers can generate reports only for projects they own.
 
 - A project report must have been successfully generated.
 
@@ -96,7 +99,8 @@ error and retry the export without regenerating the report.
 | **Access denied** | The logged-in user has insufficient permissions to export the project report. | Contact an administrator or the project manager who owns the project. |
 | **Unable to export report. Please try again.** | The report export operation failed. | Retry the report export. |
 
-> **Note:** Large report exports may take up to 60 seconds.
+!!! note
+    Large report exports may take up to 60 seconds.
 
 ## Related documentation
 

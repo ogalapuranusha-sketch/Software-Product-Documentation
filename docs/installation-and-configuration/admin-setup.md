@@ -5,6 +5,7 @@ This guide describes how to create the initial administrator account in TaskFlow
 
 ## Before you begin
 Ensure that:
+
 - TaskFlow is installed and running on your server.
 - You can access TaskFlow through a supported web browser.
 
@@ -15,6 +16,7 @@ The administrator account setup page, **Welcome to TaskFlow — Create your admi
 All fields on the setup page are mandatory.
 
 To create an administrator account, follow these steps:
+
 1. In the **Full name** field, enter your full name (2-100 characters). Use only letters, spaces, hyphens and apostrophes.
 2. In the **Email sddress** field, enter a valid, unique email address of up to 254 characters.
 3. In the **Password** field, enter a password of 12–64 characters that meets the following requirements:

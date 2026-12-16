@@ -4,7 +4,8 @@
 This guide describes how administrators can deactivate a user account in TaskFlow.
 
 ## Before you begin
-Ensure that:
+Ensure that:  
+
 - You have administrator permissions.
 - The user account has an **Active** or **Pending** status.
 - All incomplete tasks assigned to the user have been reassigned.
@@ -24,7 +25,8 @@ Ensure that:
 6. In the **Deactivate User** confirmation dialog, click **Deactivate**.
 
 ## Expected result
-After successful deactivation:
+After successful deactivation:  
+
 - The success message **User deactivated successfully.** appears.
 - The confirmation dialog closes.
 - The user list refreshes automatically.
@@ -35,7 +37,8 @@ After successful deactivation:
 - Any unused account activation links are invalidated.
 - Existing task history is retained.
 
-> **Note:** The user account is not permanently deleted.
+!!! note
+    The user account is not permanently deleted.
 
 ## Impact of user deactivation
 The following table describes the impact of account deactivation on existing tasks.
@@ -46,7 +49,8 @@ The following table describes the impact of account deactivation on existing tas
 |**In Progress**|	Must be reassigned before deactivation.|
 |**Done**|	Remains associated with the deactivated user.|
 
-> **Note:** The application does not automatically delete, reassign or change the status of existing tasks during account deactivation.
+!!! note
+    The application does not automatically delete, reassign or change the status of existing tasks during account deactivation.
 
 ## Troubleshooting
 

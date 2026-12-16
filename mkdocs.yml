@@ -1,0 +1,70 @@
+site_name: TaskFlow Documentation
+site_description: Product documentation for TaskFlow 2.0.0
+site_author: Documentation Team
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: teal
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+
+    - scheme: slate
+      primary: teal
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+
+nav:
+  - Home: index.md
+  - Introduction:
+      - Overview: introduction/product-overview.md
+      - Getting Started: introduction/getting-started.md
+  - Administration Guide:
+      - Installation: installation-and-configuration/installation.md
+      - Configuration: installation-and-configuration/configuration.md
+      - Administrator Account Setup: installation-and-configuration/admin-setup.md
+  - How-to Guides:
+          - Add a User: how-to-guides/add-users.md
+          - Activate a User Account: how-to-guides/activate-user-account.md
+          - Deactivate a User Account: how-to-guides/deactivate-user-account.md
+  - User Guides:
+      - Project Management: user-guides/project-management.md
+      - Task Management: user-guides/task-management.md
+      - Generate Reports: user-guides/report-generation.md
+  - References:
+      - Roles and Permissions: reference/roles-and-permissions.md
+      - Task Lifecycle: reference/task-lifecycle.md
+
+  - Troubleshooting: troubleshooting/troubleshooting.md
+
+  - FAQs: frequently-asked-questions/faqs.md
+
+  - Release Notes:
+      - Version 2.0.0: release-notes/v2.0.0.md
+
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format

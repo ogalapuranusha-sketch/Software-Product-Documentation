@@ -2,8 +2,7 @@
 
 ## Overview
 
-This guide provides solutions to common issues encountered
-while installing, configuring and using TaskFlow.
+This guide provides solutions to common issues encountered while installing, configuring and using TaskFlow.
 
 ## Installation and configuration
 
@@ -172,3 +171,4 @@ For more information, see
 - [Installation guide](../installation-and-configuration/installation.md)
 - [Configuration guide](../installation-and-configuration/configuration.md)
 - [Roles and permissions](../reference/roles-and-permissions.md)
+- [Task lifecycle](../reference/task-lifecycle.md)

@@ -4,6 +4,7 @@
 TaskFlow uses role-based access control (RBAC) to determine which features and operations are available to each user.
 
 ## User roles
+
 |Role|Responsibility|
 |---|---|
 |Administrator	|Manage users, configure TaskFlow, manage projects and tasks, and generate reports.|
@@ -11,6 +12,7 @@ TaskFlow uses role-based access control (RBAC) to determine which features and o
 |Team Member|	View assigned projects, work on assigned tasks and update task status and add task comments.|
 
 ## Role-based access permissions
+
 |Functionality|	Administrator	|Project Manager|	Team Member|
 |---|----|---|---|
 |Manage users|	Yes|	No|	No|
@@ -29,6 +31,7 @@ TaskFlow uses role-based access control (RBAC) to determine which features and o
 |Restore archived projects|Yes|No|No|
 
 ## Permission scope
+
 - Project managers can manage only the projects they own.  
 - Team members can access only the projects to which they have been added.
 
