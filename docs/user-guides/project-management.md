@@ -7,6 +7,7 @@ This guide describes how to create, view, edit and archive projects in TaskFlow.
 
 ### Prerequisites
 Ensure that:
+
 - TaskFlow is installed and running on your server.
 - You can access TaskFlow through a supported web browser.
 - You are logged in to TaskFlow with the **Administrator** or **Project Manager** role.
@@ -19,17 +20,22 @@ Ensure that:
 2. Click **Create Project** in the upper-right corner of the **Projects** page.  
     The **Create Project** form appears.
 
-3. In the **Create Project** form, complete the following fields:
+3. In the **Create Project** form, complete the following fields:  
+
     - In the **Project Name** field, enter a project name of 3–100 characters. The name must be unique among active projects.
     - Optionally, enter a project description of up to 500 characters in the **Description** field.
     - In the **Start Date** field, select a valid start date using the date picker.
     - In the **End Date** field, select a date that is on or after the start date.
     - From the **Project Manager** drop-down list, select an active user with a Project Manager role.
+
 4. Click **Create Project**.
-     > **Note:** To cancel project creation, click **Cancel**.
+
+    !!! note
+        To cancel project creation, click **Cancel**.
 
 ### Expected result
 The newly created project appears on the **Projects** page with **Active** status.  
+
 The assigned project manager can add team members through the project's **Members** tab.
 
 ### Troubleshooting
@@ -41,7 +47,9 @@ The assigned project manager can add team members through the project's **Member
 ## View a project
 
 ### Prerequisites
+
 Ensure that:
+
 - TaskFlow is installed and running on your server.
 - You can access TaskFlow through a supported web browser.
 - You are logged in to TaskFlow.
@@ -57,7 +65,8 @@ The **Project Details** page appears with the selected project's name as the pag
 
 ### Project visibility
 
-TaskFlow displays projects based on your role:  
+TaskFlow displays projects based on your role: 
+
 |User role	|Visible projects|
 |-------|-----|
 |**Administrator**|	All projects in TaskFlow.|
@@ -78,8 +87,7 @@ Archived projects are accessible in read-only mode.
 
 ### Search, filter and sort projects
 
-On the **Projects** page, you can search, filter and
-sort projects using the following options:
+On the **Projects** page, you can search, filter and sort projects using the following options:
 
 | Functionality | Behaviour |
 |---|---|
@@ -88,20 +96,19 @@ sort projects using the following options:
 | **Sort** | Sort by Project Name, Start Date or End Date in ascending or descending order. |
 
 By default:
+
 - The status filter is set to **Active**.
 - Projects are sorted by Project Name in ascending order.
 
-Search, filtering and sorting apply only to projects
-that you have permission to access.
+Search, filtering and sorting apply only to projects that you have permission to access.
 
-If no accessible projects match the search or filter
-criteria, or no projects are available to view,
-the **No projects found.** message appears.
+If no accessible projects match the search or filter criteria, or no projects are available to view, the **No projects found.** message appears.
 
 ## Edit a project
 
 ### Prerequisites
-Ensure that:
+Ensure that:  
+
 - TaskFlow is installed and running on your server.
 - You can access TaskFlow through a supported web browser.
 - You are logged in to TaskFlow with the Administrator or Project Manager role.
@@ -121,25 +128,31 @@ Ensure that:
 4. Select **Edit Project**.  
     The **Edit Project** form appears, prepopulated with the project's existing information.  
 
-5. Modify the applicable fields as needed:
+5. Modify the applicable fields as needed:  
+
     - In the **Project Name** field, enter the updated project name. The name must contain 3–100 characters and be unique among other active projects.
     - In the **Description** field, modify or clear the existing project description. The description must not exceed 500 characters.
     - In the **Start Date** field, select a valid start date using the date picker.
     - In the **End Date** field, select a date that is on or after the start date.
 
-        > **Note:** Modified project dates must not cause any existing task due dates to fall outside the project duration.
+        !!!note
+            Modified project dates must not cause any existing task due dates to fall outside the project duration.
 
     - If you are an administrator, select an active user with the Project Manager role from the **Project Manager** drop-down list.
 
-        > **Note:** The **Project Manager** field is read-only for project managers. Only administrators can reassign project ownership.
+        !!! note
+            The **Project Manager** field is read-only for project managers. Only administrators can reassign project ownership.
 
-    > **Note:** Mandatory fields cannot be cleared.
+    !!! note
+        Mandatory fields cannot be cleared.
 
 6. Click **Save Changes**.
 
-    > **Note:** To discard unsaved changes and return to the **Project Details** page, click **Cancel**.
+    !!! note
+        To discard unsaved changes and return to the **Project Details** page, click **Cancel**.
 
 ### Expected result
+
 - The message **Project updated successfully.** appears.
 - You return to the **Project Details** page, which
   displays the updated project information.
@@ -151,8 +164,11 @@ Ensure that:
 ### Project editing permissions
 
 Administrators can edit any active project.  
+
 Project managers can edit only active projects they own.  
+
 Team members cannot edit projects.  
+
 The following table identifies which project fields each authorized role can edit.
 
 |Field|	Administrator|	Project Manager (owner)|
@@ -164,14 +180,13 @@ The following table identifies which project fields each authorized role can edi
 |**Project Manager**|Yes|No|
 
 If an administrator changes the assigned project manager:
+
 - Project management permissions are transferred to
   the newly assigned project manager.
 - The previous project manager retains viewing access
   only if they are a project member.
 
-Archived projects are read-only and cannot be edited.  
-An administrator must restore an archived project
-before it can be edited.    
+Archived projects are read-only and cannot be edited. An administrator must restore an archived project before it can be edited.  
 Only administrators can reassign project ownership.  
 Project status cannot be modified through the **Edit Project** form.
 
@@ -196,7 +211,9 @@ are saved.
 ## Archive a project
 
 ### Prerequisites
-Ensure that:
+
+Ensure that:  
+
 - TaskFlow is installed and running on your server.
 - You can access TaskFlow through a supported web browser.
 - You are logged in to TaskFlow with the Administrator or Project Manager role.
@@ -216,7 +233,8 @@ Ensure that:
     The **Archive Project** confirmation dialog appears.
 5. Click **Archive**.
 
-     > **Note:** To cancel the archiving operation, click **Cancel**.
+    !!! note
+        To cancel the archiving operation, click **Cancel**.
 
 ### Expected result
 - The message **Project archived successfully.** appears.
@@ -225,7 +243,8 @@ Ensure that:
 - The project becomes read-only.
 - Existing task history is retained.
 
-> **Note:** Users cannot create or modify tasks in archived projects. Only administrators can restore archived projects.
+!!! note
+    Users cannot create or modify tasks in archived projects. Only administrators can restore archived projects.
 
 ### Troubleshooting
 
@@ -241,12 +260,14 @@ If the archiving operation fails, the project retains its **Active** status.
 ### Prerequisites
 
 Ensure that:
+
 - TaskFlow is installed and running on your server.
 - You can access TaskFlow through a supported web browser.
 - You are logged in to TaskFlow with the **Administrator** role.
 - The project you want to restore has **Archived** status.
 
-> **Note:** The **Restore Project** option is visible only to administrators when the project has **Archived** status.
+!!! note
+    The **Restore Project** option is visible only to administrators when the project has **Archived** status.
 
 ### To restore a project
 
@@ -261,7 +282,8 @@ Ensure that:
     The **Restore Project** confirmation dialog appears.
 6. Click **Restore**.
 
-    > **Note:** To cancel the restoration operation, click **Cancel**.
+    !!! note
+        To cancel the restoration operation, click **Cancel**.
 
 ### Expected result
 
@@ -284,3 +306,4 @@ If the restoration operation fails, the project retains its **Archived** status 
 ## Related documentation
 - [Task management](task-management.md)
 - [Roles and permissions](../reference/roles-and-permissions.md)
+- [Task lifecycle](../reference/task-lifecycle.md)

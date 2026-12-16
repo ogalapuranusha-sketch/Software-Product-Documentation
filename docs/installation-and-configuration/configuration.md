@@ -14,11 +14,9 @@ For instructions on extracting the installation package and creating the `.env` 
 
 ## Configure TaskFlow
 1. Navigate to the TaskFlow installation directory.
-2. Open the `.env` file using a text editor such as `nano`:
-    ```bash
-    nano .env
-    ```
-3. Update the environment variables according to your deployment environment. See the [Environment variable reference](#environment-variable-reference) section for details.
+2. Open the `.env` file using a text editor.
+3. Update the environment variables according to your deployment environment.  
+    See the [Environment variable reference](#environment-variable-reference) section for details.
 4. Save and close the `.env` file.
 
 ## Environment variable reference
@@ -38,25 +36,30 @@ Required environment variables must have valid values. You can retain the defaul
 
 Optional environment variables can be configured according to your deployment requirements.
 
-> **Warning:** Do not modify database credentials in an existing deployment without following the supported database credential update procedure.
+!!! warning
+    Do not modify database credentials in an existing deployment without following the supported database credential update procedure.
 
 ## Apply configuration changes
 
-If TaskFlow is already running, perform the following steps to apply configuration changes:
+If TaskFlow is already running, perform the following steps to apply configuration changes:  
+
 1. Save and close the `.env` file.
+
 2. Run the following command from the TaskFlow installation directory to recreate the containers:
 
     ```bash
     docker compose up -d --force-recreate
     ```
+
+    !!! note
+        Recreating the containers may temporarily interrupt application access.
+
 3. Verify the container status:
 
     ```bash
     docker compose ps
     ```
     Ensure that all required TaskFlow containers are running.
-
-> **Note:** Recreating the containers may temporarily interrupt application access.
 
 ## Example configuration
 ```dotenv
@@ -73,8 +76,12 @@ MAX_UPLOAD_SIZE=10
 SMTP_HOST=
 SMTP_PORT=587
 ```
-> **Note:** Replace `<your-secure-password>` with a secure database password before starting TaskFlow.  
-> **Note:** If TaskFlow is deployed on a remote server, the administrator should configure `APP_BASE_URL` using the appropriate server hostname or IP address instead of `localhost`. If you change the application port, update the URL accordingly.
+
+!!! note
+    Replace `<your-secure-password>` with a secure database password before starting TaskFlow.
+
+!!! note
+    If TaskFlow is deployed on a remote server, the administrator should configure `APP_BASE_URL` using the appropriate server hostname or IP address instead of `localhost`. If you change the application port, update the URL accordingly.
 
 ## Security considerations
 

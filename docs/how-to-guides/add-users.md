@@ -5,6 +5,7 @@ This guide describes how to add new users to TaskFlow and assign roles to them.
 
 ## Before you begin
 Ensure that:
+
 - TaskFlow is installed and running on your server.  
     For detailed instructions, see the [Installation guide](../installation-and-configuration/installation.md).
 
@@ -41,11 +42,15 @@ invitation email to the new user's registered email address.
 
 ## Share an activation link manually
 If SMTP is not configured:  
+
 1. On the User Management page, locate the newly added user with **Pending** status.
+
 2. Select **Copy Activation Link** for the user.
+
 3. Securely share the copied activation link with the intended user.
 
-> **Note:** Activation links expire after 24 hours and can be used only once.
+    !!! note
+        Activation links expire after 24 hours and can be used only once.
 
 ## Next steps
 The invited user must activate their account before logging in to TaskFlow. For instructions, see [Activate your TaskFlow account](activate-user-account.md).

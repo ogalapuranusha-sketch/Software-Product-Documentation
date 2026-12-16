@@ -8,6 +8,7 @@ This guide describes how to create tasks, assign tasks to project members and up
 ### Prerequisites
 
 Ensure that:
+
 - TaskFlow is installed and running on your server.
 - You can access TaskFlow through a supported web browser.
 - You are logged in to TaskFlow with the **Administrator** or **Project Manager** role.
@@ -36,17 +37,21 @@ Ensure that:
     - Optionally, click **Choose file** in the **Attachments** field and select a file to attach.
 
         The supported file formats are as follows:  
+
         - PDF
         - PNG
         - JPG
         - DOCX  
 
         The default maximum attachment size is 10 MB per file.
-    > **Note:** The maximum attachment size is configurable through the `MAX_UPLOAD_SIZE` environment variable.
+
+    !!! note
+        The maximum attachment size is configurable through the `MAX_UPLOAD_SIZE` environment variable.
 
 6. Click **Create Task**.
 
-    > **Note:** To cancel task creation, click **Cancel**.
+    !!! note
+        To cancel task creation, click **Cancel**.
 
 ### Expected result
 
@@ -76,6 +81,7 @@ The following errors can occur when creating a task in TaskFlow:
 ### Prerequisites
 
 Ensure that:
+
 - TaskFlow is installed and running on your server.
 - You can access TaskFlow through a supported web browser.
 - You are logged in to TaskFlow with the **Administrator** or **Project Manager** role.
@@ -99,7 +105,8 @@ Ensure that:
 6. In the **Assign Task** dialog, select an active project member from the **Assignee** drop-down list.
 7. Click **Assign**.
 
-    > **Note:** To cancel task assignment, click **Cancel**.
+    !!! note
+        To cancel task assignment, click **Cancel**.
 
 ### Expected result
 
@@ -113,7 +120,9 @@ Ensure that:
 ### Troubleshooting
 
 If task assignment fails, the **Assign Task** dialog remains open, the assignee selection, if any, is retained and the task's existing assignee information remains unchanged. Resolve the error and retry the assignment.
-> **Note:** Assignment errors may occur if the project status, task status or user permissions change after the **Assign Task** dialog is opened.
+
+!!! note
+    Assignment errors may occur if the project status, task status or user permissions change after the **Assign Task** dialog is opened.
 
 |Error message	|Cause|	Resolution|
 |------|------|-----|
@@ -127,7 +136,9 @@ If task assignment fails, the **Assign Task** dialog remains open, the assignee 
 ## Update task status
 
 ### Prerequisites
+
 Ensure that:
+
 - TaskFlow is installed and running on your server.
 - You can access TaskFlow through a supported web browser.
 - You are logged in to TaskFlow with the **Administrator**, **Project Manager** or **Team Member** role.
@@ -135,7 +146,8 @@ Ensure that:
 - If you are a team member, the task is assigned to you and has **To Do** or **In Progress** status.
 - If you are a project manager, you own the project containing the task whose status you want to update.
 
-> **Note:** Only administrators and authorized project managers can reopen completed tasks by changing their status from **Done** to **In Progress**.
+!!! note
+    Only administrators and authorized project managers can reopen completed tasks by changing their status from **Done** to **In Progress**.
 
 ### Supported status transitions
 
@@ -161,7 +173,8 @@ Direct transition from **To Do** to **Done** is not permitted.
 6. Select a permitted status from the **New Status** drop-down list.
 7. Click **Update**.
 
-    > **Note:** To cancel the task status update, click **Cancel**.
+    !!! note
+        To cancel the task status update, click **Cancel**.
 
 ### Expected result
 
@@ -177,7 +190,8 @@ Direct transition from **To Do** to **Done** is not permitted.
 
 If the task status update fails, the **Update Task Status** dialog remains open, the new status selection, if any, is retained and the task's existing status remains unchanged. Resolve the error and retry the update.
 
-> **Note:** Errors may occur if the project status, task status, task assignment or user permissions change after the **Update Task Status** dialog is opened.
+!!! note
+    Errors may occur if the project status, task status, task assignment or user permissions change after the **Update Task Status** dialog is opened.
 
 | Error message | Cause | Resolution |
 |---|---|---|
@@ -191,4 +205,5 @@ If the task status update fails, the **Update Task Status** dialog remains open,
 
 - [Project management](project-management.md)
 - [Roles and permissions](../reference/roles-and-permissions.md)
+- [Task lifecycle](../reference/task-lifecycle.md)
 

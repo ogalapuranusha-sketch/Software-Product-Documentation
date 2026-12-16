@@ -20,6 +20,7 @@ Make sure your environment meets the following system requirements before instal
 
 ### Client requirements
 TaskFlow supports the latest two major versions of the following web browsers:
+
 - Google Chrome
 - Microsoft Edge
 - Mozilla Firefox
@@ -48,13 +49,11 @@ TaskFlow supports the latest two major versions of the following web browsers:
         ```
 
 3. **Update environment variables**.
-    - Open the `.env` file using a text editor, such as `nano`:
-        ```bash
-        nano .env
-        ```
-        Update the required environment variables according to your deployment environment.  
-        Save and close the `.env` file.  
-        For detailed configuration information, see the [Configuration guide](configuration.md).
+    - Open the `.env` file using a text editor.
+    - Update the required environment variables according to your deployment environment.  
+    - Save and close the `.env` file.  
+
+    For detailed configuration information, see the [Configuration guide](configuration.md).
 
 4. **Start the application**.
     - Start the TaskFlow services in detached mode:
@@ -78,5 +77,5 @@ TaskFlow supports the latest two major versions of the following web browsers:
 On first launch, **TaskFlow** displays the administrator account setup page.
 
 ## Next steps
-After installing TaskFlow, complete the initial administrator account setup.  
-For instructions, see the [Create an administrator account](admin-setup.md).
+After installing TaskFlow, complete the initial administrator account setup and TaskFlow configuration.  
+For instructions, see the [Create an administrator account](admin-setup.md) and [Configure TaskFlow](configuration.md)
