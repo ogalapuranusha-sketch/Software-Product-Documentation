@@ -1,5 +1,8 @@
 # TaskFlow - Project and Task Management Software
 
+!!! note "Portfolio project"
+    TaskFlow is a fictional software product created for my technical writing portfolio.
+
 ## Overview
 TaskFlow is a self-hosted, web-based project and task management application that provides a centralized workspace where teams can collaborate and monitor project activities. It helps streamline project management and reduce manual tracking.
 
@@ -130,3 +133,18 @@ For detailed instructions, see the following guides:
 
 ### Release notes
 - [TaskFlow 2.0.0 Release Notes](release-notes/v2.0.0.md)
+
+
+## About this documentation project
+
+TaskFlow is a fictional software product created for my 
+technical writing portfolio.
+
+This project demonstrates my skills in software product 
+documentation, information architecture, task-based writing, 
+technical reference documentation, and docs-as-code workflows.
+
+**Author:** Anusha Ogalapur
+
+**Tools and technologies:** Markdown, Git, GitHub, Visual 
+Studio Code, Material for MkDocs, Mermaid, and GitHub Pages.
